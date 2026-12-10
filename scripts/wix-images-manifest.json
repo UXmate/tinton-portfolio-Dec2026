@@ -1,0 +1,447 @@
+[
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_d5a32c6c4dcf443692377d646d7699d2~mv2.png",
+  "local": "assets/images/opatter/majority-awesome-go-ahead.webp",
+  "alt": "Majority Awesome \u2014 go ahead (Opatter card visual)"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_1537bc2b54314ef3a55daff947a2d470~mv2.png",
+  "local": "assets/images/network-rail/virtual-lineside-inspection-desktop-application-hero-screen.webp",
+  "alt": "Virtual Lineside Inspection desktop application hero screen"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_342a3a156e78419f9d3ab33c1b842e24~mv2.png",
+  "local": "assets/images/network-rail/mvp-direction-setting-workshop-artefacts.webp",
+  "alt": "MVP direction-setting workshop artefacts"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_087d75e86e03466e80957a75b8a987e7~mv2.png",
+  "local": "assets/images/network-rail/user-persona-1-field-inspection-engineer.webp",
+  "alt": "User persona 1: Field inspection engineer"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_177208db1a9142469a8f79abdcd9d590~mv2.png",
+  "local": "assets/images/network-rail/user-persona-2-back-office-inspector.webp",
+  "alt": "User persona 2: Back-office inspector"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_b832c4dbbe7f4bf49ca2192f4dc25d64~mv2.png",
+  "local": "assets/images/network-rail/pain-points-and-opportunities-chart.webp",
+  "alt": "Pain points and opportunities chart"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_730e72963f5d4062abcf6e53c4c7ebb3~mv2.png",
+  "local": "assets/images/network-rail/user-flow-diagram-for-virtual-inspection.webp",
+  "alt": "User flow diagram for virtual inspection"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_090aaa4c1d0b4b2292365dcabb04ba22~mv2.png",
+  "local": "assets/images/network-rail/customer-journey-map.webp",
+  "alt": "Customer journey map"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_27991d9683c44cc18217bea9cb81f16d~mv2.png",
+  "local": "assets/images/network-rail/visual-style-guide-and-component-library.webp",
+  "alt": "Visual style guide and component library"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_9d4c1149d3f741299024e7b486e55124~mv2.png",
+  "local": "assets/images/network-rail/layout-option-1.webp",
+  "alt": "Layout option 1"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_60ae03c3eece4d269ecde76c04ccc1b9~mv2.png",
+  "local": "assets/images/network-rail/layout-option-2.webp",
+  "alt": "Layout option 2"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_aec11452d9844a4e9f4e634a9645c987~mv2.png",
+  "local": "assets/images/network-rail/layout-option-3.webp",
+  "alt": "Layout option 3"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_f881762512d24ecf9b5078289588813c~mv2.png",
+  "local": "assets/images/network-rail/layout-option-4.webp",
+  "alt": "Layout option 4"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_cf08545ec8c04ea293d8c7e16c21b1c4~mv2.png",
+  "local": "assets/images/network-rail/home-dashboard-screen.webp",
+  "alt": "Home dashboard screen"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_c130de4cc7644dd68ec570da39469002~mv2.png",
+  "local": "assets/images/network-rail/asset-compliance-level-screen.webp",
+  "alt": "Asset compliance level screen"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_ade1157d9e6b4b33b827348c8804994a~mv2.png",
+  "local": "assets/images/network-rail/work-order-list-screen.webp",
+  "alt": "Work order list screen"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_bac6d7b646f04df78b9a5906ccd8dc39~mv2.png",
+  "local": "assets/images/network-rail/work-order-detail-screen.webp",
+  "alt": "Work order detail screen"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_14e2db3cc0d341259ade7ae9ca9261a7~mv2.png",
+  "local": "assets/images/network-rail/final-design-outcome-multi-screen-overview.webp",
+  "alt": "Final design outcome \u2014 multi-screen overview"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_3b583ee2e2f44e0e906ecc40b58acd37~mv2.jpg",
+  "local": "assets/images/mapfre/mapfre-auto-insurance-online-bind-redesign-hero-visual.webp",
+  "alt": "MAPFRE auto insurance online bind redesign hero visual"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_2151dd74a7eb4477a595dfefe1a87374~mv2.png",
+  "local": "assets/images/mapfre/high-level-ux-process-diagram-for-mapfre-online-bind.webp",
+  "alt": "High-level UX process diagram for MAPFRE Online Bind"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_8bbed83b658742aca77ba0733a60af94~mv2.png",
+  "local": "assets/images/mapfre/competitive-analysis-matrix-across-multiple-insurance-provid.webp",
+  "alt": "Competitive analysis matrix across multiple insurance providers"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_45192737d76d4d7db27c02ac9815136a~mv2.png",
+  "local": "assets/images/mapfre/heuristic-evaluation-of-existing-mapfre-interface.webp",
+  "alt": "Heuristic evaluation of existing MAPFRE interface"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_6ec346507f7548f78301f93f3173b07d~mv2.png",
+  "local": "assets/images/mapfre/three-lens-goals-diagram-business-user-technical.webp",
+  "alt": "Three-lens goals diagram \u2014 business, user, technical"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_d288f2d4eb9f4c5d95899726cd373b28~mv2.png",
+  "local": "assets/images/mapfre/primary-persona-jamie-working-professional.webp",
+  "alt": "Primary persona \u2014 Jamie, working professional"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_b1f46877a481466e83ec728749fda106~mv2.png",
+  "local": "assets/images/mapfre/empathy-map-for-the-primary-persona.webp",
+  "alt": "Empathy map for the primary persona"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_38df670eaefa43afa0fd338988b823c0~mv2.png",
+  "local": "assets/images/mapfre/moscow-prioritisation-board-for-mapfre-redesign.webp",
+  "alt": "MoSCoW prioritisation board for MAPFRE redesign"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_18224c58af2a46f2970b6a667beb0738~mv2.png",
+  "local": "assets/images/mapfre/information-architecture-sitemap-derived-from-card-sort.webp",
+  "alt": "Information architecture sitemap derived from card sort"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_9fd31356937b415ca07e6eb73a60a6f1~mv2.png",
+  "local": "assets/images/mapfre/task-flow-for-obtaining-an-auto-insurance-quote.webp",
+  "alt": "Task flow for obtaining an auto insurance quote"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_46752fe0ee7b4cdba242664eb5c834a5~mv2.png",
+  "local": "assets/images/mapfre/detailed-user-flow-map-for-auto-bind-quote-journey.webp",
+  "alt": "Detailed user flow map for auto bind quote journey"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_db87759770194ff7929fb8c709988695~mv2.png",
+  "local": "assets/images/mapfre/mapfre-go-brand-style-guide.webp",
+  "alt": "MAPFRE GO brand style guide"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_e4813d202fea434197de23ee5cf94f86~mv2.png",
+  "local": "assets/images/mapfre/initial-concept-sketches-across-three-layout-candidates.webp",
+  "alt": "Initial concept sketches across three layout candidates"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_81a00006dd70446b8daf798e1167e13d~mv2.png",
+  "local": "assets/images/mapfre/hi-fi-screen-desktop-dashboard.webp",
+  "alt": "Hi-fi screen \u2014 desktop dashboard"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_4fe522f74fd0417497915eb164de5d12~mv2.png",
+  "local": "assets/images/mapfre/hi-fi-screen-mobile-flow.webp",
+  "alt": "Hi-fi screen \u2014 mobile flow"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_7b7ac0f8c1f34354985e2ea2d9cf329d~mv2.png",
+  "local": "assets/images/mapfre/hi-fi-screen-long-form-wizard.webp",
+  "alt": "Hi-fi screen \u2014 long-form wizard"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_bfbd15f790534749ab699d7ff5c16b15~mv2.png",
+  "local": "assets/images/mapfre/hi-fi-screen-visual-outcome.webp",
+  "alt": "Hi-fi screen \u2014 visual outcome"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_c58ab248f3e14938a4a78bc84eb2b3a1~mv2.png",
+  "local": "assets/images/mapfre/before-and-after-comparison-of-the-quote-form.webp",
+  "alt": "Before and after comparison of the quote form"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_2cb118b8400749e9bc4e2bb53d95eb81~mv2.png",
+  "local": "assets/images/mapfre/final-visual-outcome-multi-screen-overview.webp",
+  "alt": "Final visual outcome \u2014 multi-screen overview"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_82b251233b4e4b3da7a19200f1ddc058~mv2.png",
+  "local": "assets/images/mapfre/affinity-map-of-usability-test-findings.webp",
+  "alt": "Affinity map of usability test findings"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_d24b3fe9c65f4b8a9c8fb24d17455817~mv2.png",
+  "local": "assets/images/koko/koko-app-hero-phone-screens-showing-parking-search-and-rewar.webp",
+  "alt": "KOKO app hero \u2014 phone screens showing parking search and rewards"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_ed64a95d623d4e61b634aebabc3482f6~mv2.png",
+  "local": "assets/images/koko/project-roadmap-across-discovery-strategy-design-build-and-l.webp",
+  "alt": "Project roadmap across discovery, strategy, design, build and launch phases"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_b0673c59c827490db7cd3f58fa18c513~mv2.jpg",
+  "local": "assets/images/koko/observational-research-at-a-busy-parking-area.webp",
+  "alt": "Observational research at a busy parking area"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_a269837801bc471184ae3de4872b0602~mv2.png",
+  "local": "assets/images/koko/interview-question-guide.webp",
+  "alt": "Interview question guide"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_4d72f2f6eb9140ac97aa4fb7326f5f87~mv2.png",
+  "local": "assets/images/koko/interview-responses-summary.webp",
+  "alt": "Interview responses summary"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_fe22a848104040e3a39dbe22d063560c~mv2.png",
+  "local": "assets/images/koko/competitive-analysis-matrix-of-parking-apps.webp",
+  "alt": "Competitive analysis matrix of parking apps"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_012e473f6d0e48feb08cc40338b499a5~mv2.png",
+  "local": "assets/images/koko/user-insights-map.webp",
+  "alt": "User insights map"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_2a75f326586844fcb3689ee325450951~mv2.png",
+  "local": "assets/images/koko/primary-persona-pauline.webp",
+  "alt": "Primary persona \u2014 Pauline"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_0d5f3e625cdb4792a7aef3a46c28b727~mv2.png",
+  "local": "assets/images/koko/current-state-customer-journey-map.webp",
+  "alt": "Current-state customer journey map"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_b05fbfde088c42c38cf96eb422a144a5~mv2.png",
+  "local": "assets/images/koko/task-listing-derived-from-user-goals.webp",
+  "alt": "Task listing derived from user goals"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_e41e762368b448c287322d263707a5c6~mv2.png",
+  "local": "assets/images/koko/user-flow-diagram-with-multiple-paths-to-key-goals.webp",
+  "alt": "User flow diagram with multiple paths to key goals"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_9dbd51298e9d4d538f03ab3aa27cec6b~mv2.png",
+  "local": "assets/images/koko/information-architecture-of-the-koko-app.webp",
+  "alt": "Information architecture of the KOKO app"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_2e9a27ec7c8040f9b79248b650b82f90~mv2.png",
+  "local": "assets/images/koko/koko-design-library-and-style-guide.webp",
+  "alt": "KOKO design library and style guide"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_72949539c3a04c628388e5ba075cf00d~mv2.png",
+  "local": "assets/images/koko/paper-prototype-sketches-set-one.webp",
+  "alt": "Paper prototype sketches \u2014 set one"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_634bd92f62ea497c8ac7c15bb6f27a36~mv2.png",
+  "local": "assets/images/koko/paper-prototype-sketches-set-two.webp",
+  "alt": "Paper prototype sketches \u2014 set two"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_cd1002ac3fdc46eb8189e5bd7553f282~mv2.png",
+  "local": "assets/images/koko/low-fidelity-wireframes-parking-space-booking-flow.webp",
+  "alt": "Low-fidelity wireframes \u2014 parking space booking flow"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_0befc46bd88742198f05e2e2c5a37a00~mv2.png",
+  "local": "assets/images/koko/low-fidelity-wireframes-offers-and-points-redemption.webp",
+  "alt": "Low-fidelity wireframes \u2014 offers and points redemption"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_cf03e2af3c9f41d9a5e879c4a9b1a37c~mv2.png",
+  "local": "assets/images/koko/final-ui-hi-fi-screens-delivered-to-development.webp",
+  "alt": "Final UI \u2014 hi-fi screens delivered to development"
+ },
+ {
+  "url": "https://play-lh.googleusercontent.com/WYXt9L4mpaQU0rp-Tj5eXoY9luLZnJ6h4rLg6M2smKr8izl1dUwWlHI1u-QFydiiNOhjUfZUlLaWZDS4RC9F=s512",
+  "local": "assets/images/koko/koko-park-and-shop-app-icon.webp",
+  "alt": "KOKO Park and Shop app icon"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_416caca31a544808b9a0ebea15a14487~mv2_d_1600_1202_s_2.jpg",
+  "local": "assets/images/opatter/opatter-app-hero-friends-giving-opinions-on-a-purchase.webp",
+  "alt": "Opatter app hero \u2014 friends giving opinions on a purchase"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_7152fe07db8641549a94c18a18002717~mv2.png",
+  "local": "assets/images/opatter/research-chart-social-circle-sizes.webp",
+  "alt": "Research chart \u2014 social circle sizes"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_fe155d084abc48bd838d173e0dcbbc39~mv2.png",
+  "local": "assets/images/opatter/research-chart-trust-and-closeness.webp",
+  "alt": "Research chart \u2014 trust and closeness"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_7c96c95a71fb4a7bae4a7dd3b83407e4~mv2.png",
+  "local": "assets/images/opatter/interview-synthesis-board.webp",
+  "alt": "Interview synthesis board"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_701d39848fff4e0dabf6e3d9c82c10fd~mv2.png",
+  "local": "assets/images/opatter/chart-weight-of-friends-opinions-versus-crowd-ratings.webp",
+  "alt": "Chart \u2014 weight of friends' opinions versus crowd ratings"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_23c763f1024045f48bb37c9f2cee2e33~mv2.jpg",
+  "local": "assets/images/opatter/choosing-a-gift-for-someone-else.webp",
+  "alt": "Choosing a gift for someone else"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_21b17e07e57c4000a11c2f4eb233250f~mv2.jpg",
+  "local": "assets/images/opatter/choosing-something-for-yourself.webp",
+  "alt": "Choosing something for yourself"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_67a80fb84b504667b34841a59bb371b4~mv2.png",
+  "local": "assets/images/opatter/mini-persona-john.webp",
+  "alt": "Mini persona \u2014 John"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_c642b5eb984747ae9917ece8ce475f2b~mv2.png",
+  "local": "assets/images/opatter/empathy-map-for-john.webp",
+  "alt": "Empathy map for John"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_c7300275fa304f50b59ec016e5c211db~mv2.png",
+  "local": "assets/images/opatter/customer-journey-map.webp",
+  "alt": "Customer journey map"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_5429d86658964942944f6b4eb2e93f29~mv2.png",
+  "local": "assets/images/opatter/before-opatter-john-s-wide-but-distant-network.webp",
+  "alt": "Before Opatter \u2014 John's wide but distant network"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_21791c8289534a61b4538518e952802f~mv2.png",
+  "local": "assets/images/opatter/after-opatter-five-trusted-friends-answer-instantly.webp",
+  "alt": "After Opatter \u2014 five trusted friends answer instantly"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_5dac363ff47f4ae681ae709dec5c8024~mv2.png",
+  "local": "assets/images/opatter/task-flow-the-most-efficient-path-to-a-decision.webp",
+  "alt": "Task flow \u2014 the most efficient path to a decision"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_ccef419578604e4ea16b2450b3d1c241~mv2.png",
+  "local": "assets/images/opatter/low-fidelity-wireframe-1.webp",
+  "alt": "Low-fidelity wireframe 1"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_a1716347ada84b92ad3d45070818ff01~mv2.png",
+  "local": "assets/images/opatter/low-fidelity-wireframe-2.webp",
+  "alt": "Low-fidelity wireframe 2"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_c02b7744793a4c4b80c278a1d4e73d9b~mv2.png",
+  "local": "assets/images/opatter/low-fidelity-wireframe-3.webp",
+  "alt": "Low-fidelity wireframe 3"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_2e6cd53f079a4945b880f584f7b78f58~mv2.png",
+  "local": "assets/images/opatter/low-fidelity-wireframe-4.webp",
+  "alt": "Low-fidelity wireframe 4"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_9604971b9fb9422abfcdd0c8e0e71650~mv2.png",
+  "local": "assets/images/opatter/low-fidelity-wireframe-5.webp",
+  "alt": "Low-fidelity wireframe 5"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_70799ade0cfa44fda406ec7af2e5bc05~mv2.png",
+  "local": "assets/images/opatter/splash-screen-with-circling-question-marks.webp",
+  "alt": "Splash screen with circling question marks"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_1acef27c709f46e9a310f61771c61331~mv2.png",
+  "local": "assets/images/opatter/sign-in-with-social-accounts.webp",
+  "alt": "Sign in with social accounts"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_5a1bda4d568442c9b36c3e445eed930a~mv2.png",
+  "local": "assets/images/opatter/twenty-most-interacted-friends-pulled-from-social-accounts.webp",
+  "alt": "Twenty most-interacted friends pulled from social accounts"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_751cc1936ed348c09874584198bc98a8~mv2.png",
+  "local": "assets/images/opatter/five-closest-friends-selected.webp",
+  "alt": "Five closest friends selected"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_34d64dd625be4035b1db68f7070794da~mv2.png",
+  "local": "assets/images/opatter/camera-captures-the-item-in-the-focus-area.webp",
+  "alt": "Camera captures the item in the focus area"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_9c634df2931d46c7990a9757fa022236~mv2.png",
+  "local": "assets/images/opatter/edit-text-and-set-response-time-with-slider.webp",
+  "alt": "Edit text and set response time with slider"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_1627282c1b6340f8b390e4b0040d09d3~mv2.png",
+  "local": "assets/images/opatter/rubber-band-interaction-step-1.webp",
+  "alt": "Rubber-band interaction step 1"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_7bedc3a6d8454909948920a20d973b4f~mv2.png",
+  "local": "assets/images/opatter/rubber-band-interaction-step-2.webp",
+  "alt": "Rubber-band interaction step 2"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_9eff767913344f8db24d6181fba6eeb2~mv2.png",
+  "local": "assets/images/opatter/rubber-band-interaction-step-3.webp",
+  "alt": "Rubber-band interaction step 3"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_5e8f23b76b124935a1eb1a3571f7c52f~mv2.png",
+  "local": "assets/images/opatter/rubber-band-interaction-step-4.webp",
+  "alt": "Rubber-band interaction step 4"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_718af4fffd9d4d57b28ee57d2b82b3dd~mv2.png",
+  "local": "assets/images/opatter/rubber-band-interaction-step-5.webp",
+  "alt": "Rubber-band interaction step 5"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_2ba69afddc2345a2b5aaf3f4631c6b01~mv2.png",
+  "local": "assets/images/opatter/friend-s-social-feed-with-awesome-and-meh-buttons.webp",
+  "alt": "Friend's social feed with Awesome and Meh buttons"
+ },
+ {
+  "url": "https://static.wixstatic.com/media/eff4a7_fbdb512dd5734506abc0c6ad18eea81c~mv2.png",
+  "local": "assets/images/opatter/majority-meh-back-out.webp",
+  "alt": "Majority Meh \u2014 back out"
+ },
+ {
+  "url": "https://play-lh.googleusercontent.com/WYXt9L4mpaQU0rp-Tj5eXoY9luLZnJ6h4rLg6M2smKr8izl1dUwWlHI1u-QFydiiNOhjUfZUlLaWZDS4RC9F=s512",
+  "local": "assets/images/koko/koko-park-and-shop-app-icon.webp",
+  "alt": "KOKO Park and Shop app icon"
+ }
+]
