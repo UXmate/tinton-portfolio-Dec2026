@@ -1,0 +1,59 @@
+name: Localize case-study images
+
+# Downloads the Wix-hosted case-study images into assets/images/<case>/,
+# converts them to WebP, rewrites index.html, and commits the result.
+# Runs automatically on every push to main while external images remain,
+# and can also be started by hand from the Actions tab ("Run workflow").
+
+on:
+  push:
+    branches: [main]
+    paths: [index.html, scripts/**]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  localize:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Skip if nothing is left to localize
+        id: check
+        run: |
+          if grep -q 'src="https://static.wixstatic.com\|src="https://play-lh.googleusercontent.com' index.html; then
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "needed=false" >> "$GITHUB_OUTPUT"
+            echo "All images are already local. Nothing to do."
+          fi
+
+      - name: Set up Python
+        if: steps.check.outputs.needed == 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        if: steps.check.outputs.needed == 'true'
+        run: pip install pillow requests
+
+      - name: Download, convert and rewrite
+        if: steps.check.outputs.needed == 'true'
+        run: python3 scripts/localize_images.py
+
+      - name: Commit the localized images (also after a partial failure, so progress is kept)
+        if: always() && steps.check.outputs.needed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/images index.html
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Localize case-study images from Wix CDN"
+            git push
+          fi
