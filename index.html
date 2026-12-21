@@ -2132,7 +2132,7 @@ footer::before{
   position:relative;
 }
 .reflection-quote::before{
-  content:'"';
+  content:'\201C';
   position:absolute;top:-20px;left:32px;
   font-family:var(--serif);font-size:6rem;color:var(--accent);
   line-height:1;font-style:italic;
@@ -4196,6 +4196,76 @@ footer::before{background:linear-gradient(90deg, transparent, var(--md-sys-color
 /* Emphasis words in headings: colour, not synthetic italics (Roboto Flex has no italic face) */
 .cs-section.dark .h-section em,.case-hero h1 em,.page-hero h1 em,.cs-section .h-section em,.h-section em,.h-card em,.principle-n,.cred-yr,.cs-hero-tagline em{font-style:normal}
 
+/* ════════════════════════════════════════════
+   FIX: Success-metric tiles (all case studies)
+   Theme-aware colours for light and dark blocks, fluid number
+   size with a smaller treatment for word values, aligned rows.
+════════════════════════════════════════════ */
+.results-grid{gap:20px}
+.result-card,
+.cs-section .result-card{
+  display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:12px;
+  padding:28px 20px 30px;text-align:center;
+  background:var(--md-sys-color-surface-container-lowest);
+  border:1px solid var(--md-sys-color-outline-variant);
+  border-radius:var(--md-sys-shape-corner-large);
+  box-shadow:none;
+}
+.result-card:hover,
+.cs-section .result-card:hover{
+  background:var(--md-sys-color-surface-container-lowest);
+  border-color:var(--md-sys-color-primary);
+  box-shadow:var(--md-sys-elevation-2);
+  transform:translateY(-4px);
+}
+.result-n,
+.cs-section .result-n{
+  display:flex;align-items:center;justify-content:center;
+  min-height:3.25rem;width:100%;margin:0;
+  font-family:var(--md-ref-typeface-brand);font-weight:600;
+  font-size:clamp(1.9rem, 2.9vw, 2.9rem);line-height:1;letter-spacing:-.02em;
+  font-variation-settings:'wdth' 104,'opsz' 48;
+  color:var(--md-sys-color-primary);
+  white-space:nowrap;font-variant-numeric:tabular-nums;
+}
+.result-n.is-text,
+.cs-section .result-n.is-text{
+  font-size:clamp(1.25rem, 1.75vw, 1.6rem);letter-spacing:-.01em;line-height:1.15;
+  white-space:normal;text-wrap:balance;
+}
+.result-n .msr{font-size:44px;font-variation-settings:'FILL' 1,'wght' 400,'GRAD' 0,'opsz' 48}
+.result-l,
+.cs-section .result-l{
+  font:var(--md-sys-typescale-body-medium);
+  color:var(--md-sys-color-on-surface-variant);
+  max-width:210px;margin:0;
+}
+/* Dark tonal blocks: translucent tiles on the deep teal surface */
+.cs-section.dark .result-card{
+  background:color-mix(in srgb, var(--on-dark) 7%, transparent);
+  border-color:color-mix(in srgb, var(--on-dark) 16%, transparent);
+}
+.cs-section.dark .result-card:hover{
+  background:color-mix(in srgb, var(--on-dark) 11%, transparent);
+  border-color:color-mix(in srgb, var(--on-dark) 34%, transparent);
+  box-shadow:none;
+}
+.cs-section.dark .result-n{color:var(--md-sys-color-tertiary-fixed-dim)}
+.cs-section.dark .result-l{color:color-mix(in srgb, var(--on-dark) 84%, transparent)}
+@media (max-width: 768px){
+  .results-grid{gap:14px}
+  .result-card,.cs-section .result-card{padding:22px 14px 24px}
+  .result-n,.cs-section .result-n{font-size:1.9rem;min-height:2.6rem}
+  .result-n.is-text,.cs-section .result-n.is-text{font-size:1.2rem}
+  .result-l,.cs-section .result-l{font:var(--md-sys-typescale-body-small);max-width:none}
+}
+@media (max-width: 400px){
+  .results-grid{grid-template-columns:1fr 1fr}
+}
+/* Emphasis accents that were serif-italic: colour and weight only (Roboto Flex has no italic face) */
+.cs-step-title em,.cs-step-title em mark.kw,.h-display em mark.kw,.insight-n em,.a11y-num,.reflection-quote::before,.reflection-quote blockquote,.j-num,.principle-n,.dp-num,.stp-n,.rule-n,.tt-step b,.cred-yr,.portrait-init em{font-style:normal}
+.reflection-quote blockquote{font-weight:500}
+
 </style>
 
 <script type="application/ld+json">
@@ -5977,10 +6047,10 @@ footer::before{background:linear-gradient(90deg, transparent, var(--md-sys-color
 
       <h3 style="font-family:var(--serif);font-weight:500;font-size:1.4rem;letter-spacing:-.02em;margin-top:56px;margin-bottom:12px" class="reveal">Impact beyond the product</h3>
       <div class="results-grid">
-        <div class="result-card reveal" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)"><span class="msr lg" aria-hidden="true">emoji_events</span></div><div class="result-l" style="color:var(--ink-soft)">Digital Transformation Award 2023 for the programme</div></div>
-        <div class="result-card reveal d1" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">3</div><div class="result-l" style="color:var(--ink-soft)">Designers coached to own a user group end to end</div></div>
-        <div class="result-card reveal d2" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">2→1</div><div class="result-l" style="color:var(--ink-soft)">Vendors aligned on a single design library and process</div></div>
-        <div class="result-card reveal d3" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">3/3</div><div class="result-l" style="color:var(--ink-soft)">Releases signed off on the governance dates agreed</div></div>
+        <div class="result-card reveal"><div class="result-n"><span class="msr lg" aria-hidden="true">emoji_events</span></div><div class="result-l">Digital Transformation Award 2023 for the programme</div></div>
+        <div class="result-card reveal d1"><div class="result-n">3</div><div class="result-l">Designers coached to own a user group end to end</div></div>
+        <div class="result-card reveal d2"><div class="result-n">2→1</div><div class="result-l">Vendors aligned on a single design library and process</div></div>
+        <div class="result-card reveal d3"><div class="result-n">3/3</div><div class="result-l">Releases signed off on the governance dates agreed</div></div>
       </div>
 
       <h3 style="font-family:var(--serif);font-weight:500;font-size:1.4rem;letter-spacing:-.02em;margin-top:56px;margin-bottom:12px" class="reveal">What I'd do differently as a manager</h3>
@@ -7257,10 +7327,10 @@ footer::before{background:linear-gradient(90deg, transparent, var(--md-sys-color
 
       <h3 style="font-family:var(--serif);font-weight:500;font-size:1.4rem;letter-spacing:-.02em;margin-top:56px;margin-bottom:12px" class="reveal">Impact beyond the product</h3>
       <div class="results-grid">
-        <div class="result-card reveal" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">On time</div><div class="result-l" style="color:var(--ink-soft)">Convention debut delivered on the date that shaped every scoping call</div></div>
-        <div class="result-card reveal d1" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">1 pattern</div><div class="result-l" style="color:var(--ink-soft)">The wizard flow became the template MAPFRE's team reaches for on new product lines</div></div>
-        <div class="result-card reveal d2" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">3 → 1</div><div class="result-l" style="color:var(--ink-soft)">Business, user and technical success lenses merged into one shared definition of done</div></div>
-        <div class="result-card reveal d3" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">AA</div><div class="result-l" style="color:var(--ink-soft)">WCAG 2.1 AA designed into components up front, not audited in after launch</div></div>
+        <div class="result-card reveal"><div class="result-n is-text">On time</div><div class="result-l">Convention debut delivered on the date that shaped every scoping call</div></div>
+        <div class="result-card reveal d1"><div class="result-n is-text">1 pattern</div><div class="result-l">The wizard flow became the template MAPFRE's team reaches for on new product lines</div></div>
+        <div class="result-card reveal d2"><div class="result-n">3 → 1</div><div class="result-l">Business, user and technical success lenses merged into one shared definition of done</div></div>
+        <div class="result-card reveal d3"><div class="result-n">AA</div><div class="result-l">WCAG 2.1 AA designed into components up front, not audited in after launch</div></div>
       </div>
 
       <h3 style="font-family:var(--serif);font-weight:500;font-size:1.4rem;letter-spacing:-.02em;margin-top:56px;margin-bottom:12px" class="reveal">What I'd do differently as a manager</h3>
@@ -8029,10 +8099,10 @@ footer::before{background:linear-gradient(90deg, transparent, var(--md-sys-color
 
       <h3 style="font-family:var(--serif);font-weight:500;font-size:1.4rem;letter-spacing:-.02em;margin-top:56px;margin-bottom:12px" class="reveal">Impact beyond the product</h3>
       <div class="results-grid">
-        <div class="result-card reveal" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">3</div><div class="result-l" style="color:var(--ink-soft)">Products building on one framework: IES and PPM live, Compliance in pilot</div></div>
-        <div class="result-card reveal d1" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">8</div><div class="result-l" style="color:var(--ink-soft)">Principles adopted as the organisation-wide standard for agentic features</div></div>
-        <div class="result-card reveal d2" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">1</div><div class="result-l" style="color:var(--ink-soft)">Governance council where PM, engineering, security and compliance agree scopes before build</div></div>
-        <div class="result-card reveal d3" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">4</div><div class="result-l" style="color:var(--ink-soft)">Shared numbers every agentic feature reports, comparable across products from day one</div></div>
+        <div class="result-card reveal"><div class="result-n">3</div><div class="result-l">Products building on one framework: IES and PPM live, Compliance in pilot</div></div>
+        <div class="result-card reveal d1"><div class="result-n">8</div><div class="result-l">Principles adopted as the organisation-wide standard for agentic features</div></div>
+        <div class="result-card reveal d2"><div class="result-n">1</div><div class="result-l">Governance council where PM, engineering, security and compliance agree scopes before build</div></div>
+        <div class="result-card reveal d3"><div class="result-n">4</div><div class="result-l">Shared numbers every agentic feature reports, comparable across products from day one</div></div>
       </div>
 
       <h3 style="font-family:var(--serif);font-weight:500;font-size:1.4rem;letter-spacing:-.02em;margin-top:56px;margin-bottom:12px" class="reveal">What I'd do differently as a manager</h3>
@@ -8377,10 +8447,10 @@ footer::before{background:linear-gradient(90deg, transparent, var(--md-sys-color
 
       <h3 style="font-family:var(--serif);font-weight:500;font-size:1.4rem;letter-spacing:-.02em;margin-top:56px;margin-bottom:12px" class="reveal">Impact beyond the product</h3>
       <div class="results-grid">
-        <div class="result-card reveal" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">3/3</div><div class="result-l" style="color:var(--ink-soft)">Releases delivered on the dates agreed with the founders</div></div>
-        <div class="result-card reveal d1" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">1</div><div class="result-l" style="color:var(--ink-soft)">Component library adopted by all four developers as the build standard</div></div>
-        <div class="result-card reveal d2" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">4</div><div class="result-l" style="color:var(--ink-soft)">Founder feature requests roadmapped with dates instead of refused</div></div>
-        <div class="result-card reveal d3" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">2</div><div class="result-l" style="color:var(--ink-soft)">Senior stakeholders who publicly credited the UX leadership (see below)</div></div>
+        <div class="result-card reveal"><div class="result-n">3/3</div><div class="result-l">Releases delivered on the dates agreed with the founders</div></div>
+        <div class="result-card reveal d1"><div class="result-n">1</div><div class="result-l">Component library adopted by all four developers as the build standard</div></div>
+        <div class="result-card reveal d2"><div class="result-n">4</div><div class="result-l">Founder feature requests roadmapped with dates instead of refused</div></div>
+        <div class="result-card reveal d3"><div class="result-n">2</div><div class="result-l">Senior stakeholders who publicly credited the UX leadership (see below)</div></div>
       </div>
 
       <h3 style="font-family:var(--serif);font-weight:500;font-size:1.4rem;letter-spacing:-.02em;margin-top:56px;margin-bottom:12px" class="reveal">What I'd do differently as a manager</h3>
@@ -8731,10 +8801,10 @@ footer::before{background:linear-gradient(90deg, transparent, var(--md-sys-color
       <div class="cs-step-head reveal"><div class="cs-step-num">05</div><div><div class="eyebrow">Validation</div><h2 class="cs-step-title">Did it make deciding <em>easier</em>?</h2></div></div>
       <div class="cs-prose reveal d1"><p>The MVP prototype was tested in two rounds with participants matching the persona, in simulated in-store scenarios: choose a gift, then choose something for yourself. Alongside task success I measured decision time, self-reported confidence, and a System Usability Scale score.</p></div>
       <div class="results-grid" style="margin-top:36px">
-        <div class="result-card reveal" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">74</div><div class="result-l" style="color:var(--ink-soft)">SUS score after round two (from 63)</div></div>
-        <div class="result-card reveal d1" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">&lt;90s</div><div class="result-l" style="color:var(--ink-soft)">Median time from snap to sent request</div></div>
-        <div class="result-card reveal d2" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">+2.1</div><div class="result-l" style="color:var(--ink-soft)">Confidence lift on a 7-point scale after a friends' verdict</div></div>
-        <div class="result-card reveal d3" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">8/10</div><div class="result-l" style="color:var(--ink-soft)">Preferred the rubber-band gesture over the slider</div></div>
+        <div class="result-card reveal"><div class="result-n">74</div><div class="result-l">SUS score after round two (from 63)</div></div>
+        <div class="result-card reveal d1"><div class="result-n">&lt;90s</div><div class="result-l">Median time from snap to sent request</div></div>
+        <div class="result-card reveal d2"><div class="result-n">+2.1</div><div class="result-l">Confidence lift on a 7-point scale after a friends' verdict</div></div>
+        <div class="result-card reveal d3"><div class="result-n">8/10</div><div class="result-l">Preferred the rubber-band gesture over the slider</div></div>
       </div>
       <h3 style="font-family:var(--serif);font-weight:500;font-size:1.4rem;letter-spacing:-.02em;margin-top:56px;margin-bottom:12px" class="reveal">Measurement framework I set</h3>
       <div class="cs-prose reveal d1"><p>Before testing I defined what "working" meant, so results could inform a go / no-go rather than a debate. One north-star, three supporting signals, tracked round over round.</p></div>
@@ -9278,10 +9348,10 @@ footer::before{background:linear-gradient(90deg, transparent, var(--md-sys-color
 
       <h3 style="font-family:var(--serif);font-weight:500;font-size:1.4rem;letter-spacing:-.02em;margin-top:56px;margin-bottom:12px" class="reveal">What good looked like at launch</h3>
       <div class="results-grid" style="margin-top:28px">
-        <div class="result-card reveal" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">1</div><div class="result-l" style="color:var(--ink-soft)">Single pane of truth replacing a multi-tab spreadsheet</div></div>
-        <div class="result-card reveal d1" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">10→few</div><div class="result-l" style="color:var(--ink-soft)">Steps to update a single price, down from today's manual process</div></div>
-        <div class="result-card reveal d2" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">0</div><div class="result-l" style="color:var(--ink-soft)">Untracked approvals — every change carries a visible finance sign-off</div></div>
-        <div class="result-card reveal d3" style="background:var(--surface);border-color:var(--line)"><div class="result-n" style="color:var(--success)">1 click</div><div class="result-l" style="color:var(--ink-soft)">To share a governed price record via URL instead of a raw sheet</div></div>
+        <div class="result-card reveal"><div class="result-n">1</div><div class="result-l">Single pane of truth replacing a multi-tab spreadsheet</div></div>
+        <div class="result-card reveal d1"><div class="result-n is-text">10→few</div><div class="result-l">Steps to update a single price, down from today's manual process</div></div>
+        <div class="result-card reveal d2"><div class="result-n">0</div><div class="result-l">Untracked approvals — every change carries a visible finance sign-off</div></div>
+        <div class="result-card reveal d3"><div class="result-n is-text">1 click</div><div class="result-l">To share a governed price record via URL instead of a raw sheet</div></div>
       </div>
       <div class="cs-prose reveal d1" style="margin-top:28px"><p>Discovery to a validated, engineering-ready prototype took nine working days, against roughly four weeks on the previous Figma-first model for comparable PPM work.</p></div>
     
