@@ -4273,6 +4273,77 @@ footer::before{background:linear-gradient(90deg, transparent, var(--md-sys-color
   --primary-bright:var(--on-dark-eyebrow);
 }
 
+/* ════════════════════════════════════════════
+   SECTION NAVIGATION (case studies)
+   Generated at runtime from each case study's section eyebrows.
+   ≥1240px: right-edge navigation rail (icons; labels on hover/focus)
+   <1240px: floating "Sections" button + vertical menu
+════════════════════════════════════════════ */
+.cs-section{scroll-margin-top:calc(var(--nav-h) + 8px)}
+.secnav{display:none}
+.secnav.is-visible{display:block}
+.secnav-rail{
+  position:fixed;right:12px;top:50%;transform:translateY(-50%);z-index:95;
+  display:flex;flex-direction:column;gap:2px;padding:8px;
+  border-radius:var(--md-sys-shape-corner-extra-large);
+  background:color-mix(in srgb, var(--md-sys-color-surface-container) 90%, transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  box-shadow:var(--md-sys-elevation-1);
+  max-height:calc(100vh - var(--nav-h) - 140px);
+  overflow-y:auto;overflow-x:hidden;scrollbar-width:none;
+  transition:box-shadow var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard);
+}
+.secnav-rail::-webkit-scrollbar{display:none}
+.secnav-rail:hover,.secnav-rail:focus-within,.secnav-rail.is-expanded{background:var(--md-sys-color-surface-container);box-shadow:var(--md-sys-elevation-3)}
+.secnav-item{
+  position:relative;display:flex;align-items:center;justify-content:flex-end;gap:10px;
+  height:40px;padding:0 10px;border-radius:var(--md-sys-shape-corner-full);
+  color:var(--md-sys-color-on-surface-variant);
+  font:var(--md-sys-typescale-label-large);white-space:nowrap;
+  isolation:isolate;overflow:hidden;cursor:pointer;
+  transition:background var(--md-sys-motion-duration-short4),color var(--md-sys-motion-duration-short4);
+}
+.secnav-item::before{content:'';position:absolute;inset:0;border-radius:inherit;background:currentColor;opacity:0;z-index:-1;transition:opacity var(--md-sys-motion-duration-short4)}
+.secnav-item:hover::before{opacity:var(--md-sys-state-hover)}
+.secnav-item:active::before{opacity:var(--md-sys-state-pressed)}
+.secnav-item .msr{font-size:20px;font-variation-settings:'FILL' 0,'wght' 500,'GRAD' 0,'opsz' 20;flex-shrink:0;color:inherit}
+.secnav-item[aria-current="true"]{background:var(--md-sys-color-secondary-container);color:var(--md-sys-color-on-secondary-container)}
+.secnav-item[aria-current="true"] .msr{font-variation-settings:'FILL' 1,'wght' 500,'GRAD' 0,'opsz' 20}
+.secnav-lbl{max-width:0;opacity:0;overflow:hidden;text-overflow:ellipsis;transition:max-width var(--md-sys-motion-duration-medium2) var(--md-sys-motion-easing-emphasized),opacity var(--md-sys-motion-duration-short4)}
+.secnav-rail:hover .secnav-lbl,.secnav-rail:focus-within .secnav-lbl,.secnav-rail.is-expanded .secnav-lbl{max-width:260px;opacity:1}
+/* Compact mode */
+.secnav-fab{
+  position:fixed;left:16px;bottom:24px;z-index:95;display:none;align-items:center;gap:8px;
+  height:48px;padding:0 18px 0 14px;border-radius:var(--md-sys-shape-corner-large);
+  background:var(--md-sys-color-primary-container);color:var(--md-sys-color-on-primary-container);
+  font:var(--md-sys-typescale-label-large);box-shadow:var(--md-sys-elevation-3);
+  transition:box-shadow var(--md-sys-motion-duration-short4),border-radius var(--md-sys-motion-duration-medium4) var(--md-sys-motion-easing-emphasized);
+}
+.secnav-fab:hover{box-shadow:var(--md-sys-elevation-4)}
+.secnav-fab[aria-expanded="true"]{border-radius:var(--md-sys-shape-corner-full)}
+.secnav-fab .msr{font-size:20px;font-variation-settings:'FILL' 0,'wght' 500,'GRAD' 0,'opsz' 20}
+.secnav-menu{
+  position:fixed;left:16px;bottom:84px;z-index:96;
+  width:min(320px, calc(100vw - 32px));max-height:min(60vh, 520px);overflow:auto;
+  display:none;flex-direction:column;gap:2px;padding:8px;
+  border-radius:var(--md-sys-shape-corner-large);
+  background:var(--md-sys-color-surface-container);box-shadow:var(--md-sys-elevation-3);
+  transform-origin:bottom left;
+}
+.secnav-menu.is-open{display:flex;animation:secnavIn var(--md-sys-motion-duration-medium2) var(--md-sys-motion-easing-emphasized-decelerate)}
+@keyframes secnavIn{from{opacity:0;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
+.secnav-menu .secnav-item{justify-content:flex-start;height:44px;padding:0 14px;flex-direction:row-reverse}
+.secnav-menu .secnav-lbl{max-width:none;opacity:1;flex:1;white-space:normal;line-height:1.2;text-align:left}
+.secnav-menu-h{padding:8px 14px 4px;font:var(--md-sys-typescale-label-small);letter-spacing:.08em;text-transform:uppercase;color:var(--md-sys-color-on-surface-variant)}
+@media (min-width: 1240px){.secnav-fab,.secnav-menu{display:none !important}}
+@media (max-width: 1239.98px){
+  .secnav-rail{display:none}
+  .secnav.is-visible .secnav-fab{display:inline-flex}
+}
+@media (max-width: 768px){.secnav-fab{height:44px;bottom:20px}.secnav-menu{bottom:76px}}
+@media print{.secnav{display:none !important}}
+@media (prefers-reduced-motion: reduce){.secnav-lbl,.secnav-item,.secnav-fab{transition:none}.secnav-menu.is-open{animation:none}}
+
 </style>
 
 <script type="application/ld+json">
@@ -9806,6 +9877,124 @@ document.querySelectorAll('a[data-cv]').forEach(a => { a.href = CV_PDF_URL; a.do
   window.addEventListener('scroll', () => { if(!ticking){ requestAnimationFrame(update); ticking = true; } }, { passive: true });
   update();
 })();
+
+
+/* ── In-page section navigation for case studies (built from each page's section eyebrows) ── */
+const SecNav = (function(){
+  const ICONS = [
+    [/scal/i,'trending_up'], [/where it started|sprint/i,'bolt'], [/information architecture|flows/i,'map'],
+    [/wireframe/i,'architecture'], [/hi-?fi|high-fi|samples/i,'smartphone'], [/final outcome|screens/i,'star'],
+    [/beats|why /i,'auto_awesome'], [/decision|risk|guardrail/i,'shield'], [/practice/i,'book_2'],
+    [/metric|impact|result/i,'bar_chart'], [/feedback|client/i,'handshake'], [/reflection|conclusion|taught|learned/i,'psychology'],
+    [/overview|summary|context|brief/i,'description'], [/problem|challenge/i,'target'], [/role|leadership/i,'work'],
+    [/discover|research|interview/i,'search'], [/requirement|define|mapping/i,'assignment'], [/prioritis/i,'tune'],
+    [/scenario/i,'visibility'], [/persona|empathy/i,'co_present'], [/strategy/i,'explore'], [/approach|process/i,'timeline'],
+    [/framework/i,'extension'], [/design|develop/i,'brush'], [/build|deliver/i,'construction'], [/launch|validation|testing|learn/i,'verified']
+  ];
+  const iconFor = t => { for(const [re, ic] of ICONS){ if(re.test(t)) return ic; } return 'article'; };
+  const slug = t => t.toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const reduce = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const navH = () => parseInt(getComputedStyle(document.documentElement).getPropertyValue('--nav-h')) || 72;
+  let root, rail, fab, menu, items = [], sections = [], activeIdx = -1, ticking = false;
+
+  function ensureDom(){
+    if(root) return;
+    root = document.createElement('div'); root.className = 'secnav';
+    rail = document.createElement('nav'); rail.className = 'secnav-rail'; rail.setAttribute('aria-label', 'Sections on this page');
+    fab = document.createElement('button'); fab.type = 'button'; fab.className = 'secnav-fab';
+    fab.setAttribute('aria-haspopup', 'true'); fab.setAttribute('aria-expanded', 'false'); fab.setAttribute('aria-controls', 'secnav-menu');
+    const fi = document.createElement('span'); fi.className = 'msr'; fi.setAttribute('aria-hidden', 'true'); fi.textContent = 'menu_book';
+    fab.appendChild(fi); fab.appendChild(document.createTextNode('Sections'));
+    menu = document.createElement('nav'); menu.className = 'secnav-menu'; menu.id = 'secnav-menu'; menu.setAttribute('aria-label', 'Sections on this page');
+    root.appendChild(rail); root.appendChild(fab); root.appendChild(menu);
+    document.body.appendChild(root);
+    fab.addEventListener('click', e => { e.stopPropagation(); menu.classList.contains('is-open') ? closeMenu() : openMenu(); });
+    document.addEventListener('click', e => { if(menu.classList.contains('is-open') && !menu.contains(e.target) && e.target !== fab) closeMenu(); });
+    document.addEventListener('keydown', e => { if(e.key === 'Escape' && menu.classList.contains('is-open')){ closeMenu(); fab.focus({ preventScroll: true }); } });
+    window.addEventListener('scroll', () => { if(!ticking){ requestAnimationFrame(spy); ticking = true; } }, { passive: true });
+    window.addEventListener('resize', () => requestAnimationFrame(spy));
+  }
+  function openMenu(){
+    menu.classList.add('is-open'); fab.setAttribute('aria-expanded', 'true');
+    const cur = menu.querySelector('[aria-current="true"]') || menu.querySelector('.secnav-item');
+    if(cur) cur.focus({ preventScroll: true });
+  }
+  function closeMenu(){ if(!menu) return; menu.classList.remove('is-open'); fab.setAttribute('aria-expanded', 'false'); }
+
+  function makeItem(label, icon, onClick){
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'secnav-item';
+    b.setAttribute('aria-current', 'false'); b.title = label;
+    const l = document.createElement('span'); l.className = 'secnav-lbl'; l.textContent = label;
+    const i = document.createElement('span'); i.className = 'msr'; i.setAttribute('aria-hidden', 'true'); i.textContent = icon;
+    b.appendChild(l); b.appendChild(i);
+    b.addEventListener('click', onClick);
+    return b;
+  }
+
+  function build(id){
+    ensureDom();
+    items = []; sections = []; activeIdx = -1; rail.innerHTML = ''; menu.innerHTML = '';
+    const page = document.getElementById('p-' + id);
+    if(!page || !/^case-/.test(id)){ root.classList.remove('is-visible'); closeMenu(); return; }
+    const used = new Set();
+    page.querySelectorAll('section.cs-section').forEach(sec => {
+      const eb = sec.querySelector('.cs-step-head .eyebrow');
+      if(!eb) return;
+      const label = eb.textContent.replace(/\s+/g, ' ').trim();
+      if(!label) return;
+      if(!sec.id){
+        const base = id + '-' + slug(label); let s = base, n = 2;
+        while(document.getElementById(s) || used.has(s)) s = base + '-' + (n++);
+        sec.id = s;
+      }
+      used.add(sec.id);
+      sections.push(sec);
+      const icon = iconFor(label);
+      const go = () => { scrollToSection(sec); closeMenu(); };
+      const a = makeItem(label, icon, go), m = makeItem(label, icon, go);
+      rail.appendChild(a); menu.appendChild(m); items.push([a, m]);
+    });
+    if(!sections.length){ root.classList.remove('is-visible'); return; }
+    const h = document.createElement('div'); h.className = 'secnav-menu-h'; h.textContent = 'On this page';
+    menu.prepend(h);
+    root.classList.add('is-visible'); closeMenu();
+    requestAnimationFrame(spy);
+  }
+
+  function scrollToSection(sec){
+    const top = sec.getBoundingClientRect().top + window.scrollY - navH() - 8;
+    window.scrollTo({ top: Math.max(0, top), behavior: reduce() ? 'auto' : 'smooth' });
+  }
+
+  function spy(){
+    ticking = false;
+    if(!root || !sections.length || !root.classList.contains('is-visible')) return;
+    const line = navH() + window.innerHeight * 0.33;
+    let idx = -1;
+    for(let i = 0; i < sections.length; i++){ if(sections[i].getBoundingClientRect().top <= line) idx = i; }
+    if(idx === activeIdx) return;
+    activeIdx = idx;
+    items.forEach(([a, m], i) => {
+      const on = i === idx ? 'true' : 'false';
+      a.setAttribute('aria-current', on); m.setAttribute('aria-current', on);
+    });
+    // keep the active item in view inside a scrollable rail (never scroll the window)
+    if(idx >= 0 && rail.scrollHeight > rail.clientHeight){
+      const a = items[idx][0];
+      rail.scrollTop = a.offsetTop - rail.clientHeight / 2 + a.offsetHeight / 2;
+    }
+  }
+
+  return { update: build, refresh: () => requestAnimationFrame(spy) };
+})();
+/* Hook the router: rebuild the navigation whenever the page changes */
+if(typeof _switchPage === 'function'){
+  const __switchPage = _switchPage;
+  _switchPage = function(id){
+    try { return __switchPage(id); }
+    finally { try { SecNav.update(id); } catch(err) { /* navigation is non-critical */ } }
+  };
+}
 
 /* ── Footer year ── */
 const footYear = document.getElementById('foot-year');
